@@ -1,0 +1,52 @@
+{
+  "name": "insurance_backend_assessment",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "vitest run",
+    "start": "node dist/server.js",
+    "dev": "tsx watch src/server.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "joi": "^18.0.1",
+    "mongoose": "^8.19.3",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@jest/globals": "^30.2.0",
+    "@types/chai": "^5.2.3",
+    "@types/chai-http": "^4.2.4",
+    "@types/dotenv": "^8.2.3",
+    "@types/express": "^5.0.5",
+    "@types/jest": "^30.0.0",
+    "@types/joi": "^17.2.3",
+    "@types/mocha": "^10.0.10",
+    "@types/mongoose": "^5.11.97",
+    "@types/node": "^24.10.0",
+    "@types/sinon": "^17.0.4",
+    "@types/supertest": "^6.0.3",
+    "@types/uuid": "^11.0.0",
+    "chai": "^6.2.0",
+    "chai-http": "^5.1.2",
+    "jest": "^30.2.0",
+    "mocha": "^11.7.5",
+    "mongodb-memory-server": "^10.3.0",
+    "nodemon": "^3.1.10",
+    "patch-package": "^8.0.1",
+    "sinon": "^21.0.0",
+    "supertest": "^7.1.4",
+    "ts-jest": "^29.4.5",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.8"
+  }
+}
